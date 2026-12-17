@@ -1,6 +1,35 @@
-node_modules
-dist
+# Dependencias
+node_modules/
+
+# Build
+dist/
+build/
+
+# Secretos: nunca subir
 .env
 .env.*
 !.env.example
-.vercel
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cobertura y pruebas
+coverage/
+test-results/
+playwright-report/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.zip
