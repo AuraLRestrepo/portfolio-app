@@ -210,7 +210,7 @@ export default {
     },
     "chips": [
      {
-      "label": "Angular",
+      "label": "React",
       "primary": true
      },
      {
